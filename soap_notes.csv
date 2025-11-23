@@ -1,0 +1,26 @@
+patient_id,specialty,preferred_language,subjective,objective,assessment,plan
+1,Rheumatology,Spanish,57-year-old woman with rheumatoid arthritis reports morning stiffness and swollen hands.,MCP joints swollen; ESR 35.,RA flare.,Increase methotrexate to 20 mg once weekly on Mondays; Folic acid 1 mg daily; Warm compresses twice daily; Follow up in 4 weeks.
+2,Rheumatology,French,63-year-old man with gout presents with pain in right big toe after eating red meat.,Toe erythematous; uric acid 8.1.,Acute gout flare.,Increase Colchicine dosage tomorrow; Ibuprofen 600 mg every 8 hours daily for 3 days; Drink 2 liters of water daily.
+3,Rheumatology,Vietnamese,45-year-old female with lupus reports fatigue and joint pain.,ANA positive; mild joint swelling.,Mild SLE flare.,Take Hydroxychloroquine 200 mg twice daily; Apply sunscreen every morning; Follow up in 6 weeks.
+4,Neurology,Mandarin Chinese,22-year-old male reports migraines twice weekly.,Neuro exam normal.,Migraine without aura.,Take Sumatriptan now; Magnesium 400 mg every evening; Maintain headache diary daily.
+5,Neurology,Arabic,14-year-old boy reports tension headaches during school.,Mild neck stiffness.,Tension-type headaches.,Stretch in the morning and afternoon; Drink water every day.
+6,Neurology,Korean,39-year-old woman reports numbness in right hand while typing.,Positive Phalen test.,Carpal tunnel syndrome.,Wear a wrist splint nightly; Ice 15 min twice daily; Ergonomic breaks every 45 min.
+7,Oncology,Spanish,52-year-old woman in lymphoma treatment reports mild fatigue.,Hemoglobin 10.9.,Treatment-related fatigue.,Get blood infusions every 2 weeks; Take Iron every morning; Walk 20 minutes daily.
+8,Oncology,Somali,41-year-old man in leukemia follow-up reports nausea after meds.,Vitals stable.,Medication-related nausea.,Eat mall meals every 3 hours; Drink two liters of water daily.
+9,Oncology,Portuguese,48-year-old woman finishing chemo reports tingling in feet.,Mild neuropathy signs.,Chemo-induced neuropathy.,Take Vitamin-D daily; Stretch morning and night; Follow up in 3 weeks.
+10,Cardiology,Haitian Creole,65-year-old man with hypertension reports shortness of breath.,BP 160/94; crackles.,Mild HF exacerbation.,Take Lisinopril 20 mg in the morning; Take Furosemide 20 mg in the evening; Weigh yourself daily.
+11,Cardiology,Bengali,53-year-old woman reports palpitations twice this week.,EKG normal.,Possible intermittent arrhythmia.,Get blood tests in two days; Limit caffeine to 1 cup a day; Follow up next Monday.
+12,Cardiology,Russian,38-year-old man reports chest tightness while running.,Exercise tachycardia.,Exercise-related angina.,Increase exercise to 15 min a day; Get a stress test on Thursday at 9 AM.
+13,Primary Care,Vietnamese,29-year-old woman reports fatigue and cold intolerance.,TSH elevated.,Hypothyroidism.,Take Levothyroxine 50 mcg in the morning on an empty stomach; Recheck labs in 6 weeks; Walk once a week.
+14,Primary Care,Amharic,15-year-old boy reports poor sleep.,Normal vitals.,Insomnia due to irregular schedule.,Go to sleep at 10 PM; No screens after 9 PM; Drink only warm drinks every night.
+15,Primary Care,Japanese,44-year-old man reports itchy eyes and congestion.,Pale nasal mucosa.,Allergic rhinitis.,Take Cetirizine 10 mg every morning. Use nasal spray nightly; Avoid early-morning outdoor exposure.
+16,Nephrology,Spanish,71-year-old man with CKD reports leg swelling.,eGFR 40; 1+ edema.,CKD with fluid overload.,Take Furosemide 20 mg at 9 AM; Drink 1.5 liters of fluid a day; Repeat labs in 2 weeks.
+17,Nephrology,Hindi,50-year-old woman with kidney stone history reports flank discomfort.,Small non-obstructing stone.,Stable nephrolithiasis.,Get X-Ray on Friday; Tamsulosin 0.4 mg evening; Follow up in 4 weeks.
+18,Orthopedics,Korean,29-year-old man with knee pain after soccer.,Mild swelling; positive McMurray.,Suspected meniscus tear.,Apply ice daily; Take Ibuprofen 600 mg every 8 hours for 5 days; Get physical therapy for 4 weeks.
+19,Orthopedics,Mandarin Chinese,16-year-old girl with wrist pain after volleyball fall.,X-ray normal.,Wrist sprain.,Wear a brace daily for 7 days; Apply ice nightly; Avoid sports for 1 week.
+20,Orthopedics,Bengali,33-year-old woman with chronic low back pain.,Paraspinal tenderness.,Muscular low back strain.,Apply a heating pad nightly; Stretch in the morning; Take Naproxen 500 mg daily for 7 days.
+21,ENT,Russian,17-year-old girl reports sinus congestion.,Sinus tenderness.,Acute sinusitis.,Take Amoxicillin daily for 10 days; Do a saline rinse nightly; Warm compress twice daily.
+22,ENT,Arabic,12-year-old boy with hoarse voice.,Mild throat redness.,Viral laryngitis.,Rest your voice for two days; Drink warm tea twice daily; Use a humidifier nightly.
+23,Gastroenterology,Hindi,55-year-old man reports bloating and constipation.,Mild distention.,IBS mixed type.,Take fiber in the morning; Take peppermint oil before meals daily; Try a low carbohydrate diet for 4 weeks.
+24,Gastroenterology,Tagalog,26-year-old woman with acid reflux.,Mild epigastric tenderness.,GERD.,Take Omeprazole 20 mg in the morning; Avoid eating laying on side at night; Elevate head nightly.
+25,Gastroenterology,French,40-year-old man with nausea and upset stomach.,Mild dehydration.,Viral gastritis.,Drink electrolytes every 2–3 hours; Try a bland diet for two days; Take Ondansetron every 8 hours.
